@@ -1,56 +1,40 @@
-<h1 align="center">Hi 👋, I'm Venkat Chavan N</h1>
-<h3 align="center">MSc in Big Data & Artificial Intelligence | AI/ML Researcher | Neuro-Symbolic AI & LLM Systems</h3>
+<img src="./assets/stride.svg" width="100%" alt="Venkat Chavan Nagabhushana, AI researcher at the University of Agder in Grimstad, Norway. An animated runner illustrates motion tracking.">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=venkatchavan&label=Profile%20views&color=0e75b6&style=flat" alt="venkatchavan" /> </p>
+<p align="center">
+  <a href="https://venkatchavan.github.io/portfolio_vc/">Portfolio</a> ·
+  <a href="https://scholar.google.com/citations?user=8dLDVkcAAAAJ&amp;hl=en">Google Scholar</a> ·
+  <a href="https://orcid.org/0009-0001-1673-1225">ORCID</a> ·
+  <a href="https://www.linkedin.com/in/venkatchavan16/">LinkedIn</a>
+</p>
 
-- 🎓 Graduated with an **MSc in Big Data & Artificial Intelligence** from SRH University of Applied Sciences, Berlin - Thesis grade: **1.0**
+**When should a virtual coach give feedback, and when should it ask for another look?**
 
-- 🔭 Currently building **VedaNet** a neuro-symbolic reasoning framework grounded in Sanskrit epistemology (Nyaya Pramana, Advaita Vedanta), targeting EMNLP 2026
+I’m Venkat, an ICT researcher at the **University of Agder** in Grimstad, Norway. I study how multimodal AI agents interpret movement and give personalised feedback in sport and health. I test whether a coach can recognise when its evidence is too weak to offer advice.
 
-- 📝 Authored **GatConvo** (Coordinated MARL for autonomous vehicles, submitted to IEEE TTS), **H-RAG** (Hierarchical RAG for Cyber Threat Intelligence, presented at ICSDSA 2026), and **RAG-Guard** (adversarial defense for LLM pipelines)
+## Research in code
 
-- 🧪 Building **SanskritEval** an LLM evaluation benchmark for Sanskrit NLP tasks
+- **[MV-Coach-Eval](https://github.com/Venkatchavan/MV-Coach-Eval)** compares a model’s confidence with its actual accuracy when recognising movement. What changes if we add sensor noise or test on a new participant?
+- **[SanskritEval](https://github.com/Venkatchavan/SanskritEval)** tests whether language models can recover word boundaries after Sanskrit sounds merge (*sandhi*) and spot errors in grammatical case.
+- **[Coordinated driving](https://venkatchavan.github.io/portfolio_vc/project/cmarl-thesis.html)** explores how autonomous vehicles can share information through graph neural networks in CARLA traffic simulations. This was my **MSc thesis in Big Data & Artificial Intelligence** at SRH University Berlin (grade **1.0**).
 
-- 📖 Co-authored a chapter on **TinyML & Edge AI** for a Wiley publication
+## Tools I’ve built
 
-- 🌱 Currently exploring **Causal Representation Learning**, **Multi-Agent RL**, and **LLM evaluation methodology**
+| Project | What you can do with it |
+| --- | --- |
+| [Kavach AI](https://github.com/Venkatchavan/KavachCall) | Check a suspicious voice note or message with your family and practise saying no to a scammer. |
+| [ObserveML](https://github.com/Venkatchavan/ObserveML-Production-Observability) | Trace an LLM response back through the prompt, retrieved passages and tool calls. |
+| [NotSiri](https://github.com/Venkatchavan/NotSiri) | Use voice commands on macOS to work with your calendar, email, tasks and research notes. |
 
-- 👨‍💻 All of my projects are available at [https://github.com/Venkatchavan](https://github.com/Venkatchavan)
+I use **Python** and **PyTorch** for experiments, **TypeScript** for [MCP tools](https://github.com/Venkatchavan/OpenAEC-MCP) and **Swift** for macOS apps.
 
-- 📫 How to reach me: **venkat.chavan.n@gmail.com**
+## Papers and inventions
 
-- 📄 Portfolio: [https://venkatchavan.github.io/portfolio_vc/](https://venkatchavan.github.io/portfolio_vc/)
+- **[Hierarchical retrieval for cyber threat intelligence](https://venkatchavan.github.io/portfolio_vc/project/h-rag-cti.html)** · Presented in 2026. H-RAG links a report’s high-level conclusions to the passages that support them.
+- **[Encrypted vector operations for privacy-preserving machine learning and data retrieval](https://doi.org/10.1109/ICETEG66194.2025.11473203)** · Published at IEEE ICETEG 2025.
+- **[Two Indian patent applications](https://venkatchavan.github.io/portfolio_vc/#patents)** · I’m a co-inventor on applications covering evidence-based threat intelligence and automated literature reviews with citation mapping. Both were published in December 2026.
 
-- ⚡ Fun facts: Deep interest in **Vedic philosophy & Sanskrit scriptures** | Motorsport analytics enthusiast | Avid gamer (Valorant, Rocket League, PUBG)
+[All publications](https://venkatchavan.github.io/portfolio_vc/#publications) · [CV](https://venkatchavan.github.io/portfolio_vc/static/files/Venkat_Chavan_CV.pdf)
 
 ---
 
-### 🔬 Research Interests
-`Neuro-Symbolic AI` &nbsp; `LLM Evaluation` &nbsp; `Multi-Agent Reinforcement Learning` &nbsp; `Causal ML` &nbsp; `RAG Architectures` &nbsp; `Sanskrit NLP`
-
----
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/venkatchavan16" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="venkatchavan16" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-  <a href="https://pytorch.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/></a>
-  <a href="https://www.tensorflow.org" target="_blank"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/></a>
-  <a href="https://scikit-learn.org/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/></a>
-  <a href="https://pandas.pydata.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/></a>
-  <a href="https://seaborn.pydata.org/" target="_blank"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/></a>
-  <a href="https://cloud.google.com" target="_blank"><img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/></a>
-  <a href="https://firebase.google.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
-  <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a>
-  <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>
-  <a href="https://www.sqlite.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/></a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank"><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/></a>
-  <a href="https://www.figma.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/></a>
-</p>
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=venkatchavan&show_icons=true&locale=en&layout=compact" alt="venkatchavan" /></p>
+Outside the lab, I enjoy Vedic philosophy, motorsport analytics and a few rounds of Rocket League. If you’re working on virtual coaching or evaluating AI systems, [I’d love to hear from you](mailto:venkat.chavan.n@gmail.com).

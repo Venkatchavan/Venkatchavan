@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="344" viewBox="0 0 1120 344" role="img" aria-labelledby="title desc">
+<title id="title">Venkat Chavan Nagabhushana · AI researcher</title>
+<desc id="desc">A runner in motion, with tracked joints and the path of each stride. Multimodal AI and virtual coaching at the University of Agder, Norway.</desc>
+<defs>
+  <linearGradient id="base" x2="1" y2=".35">
+    <stop stop-color="#091625"/><stop offset="1" stop-color="#0a2032"/>
+  </linearGradient>
+  <radialGradient id="light">
+    <stop stop-color="#12637a" stop-opacity=".42"/><stop offset="1" stop-color="#12637a" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="fade">
+    <stop stop-color="white" stop-opacity="0"/><stop offset=".62" stop-color="white"/>
+  </linearGradient>
+  <pattern id="grid" x="3" y="12" width="36" height="36" patternUnits="userSpaceOnUse">
+    <path d="M36 0H0V36" fill="none" stroke="#82d7ec" stroke-opacity=".18"/>
+    <circle r="1.6" fill="#82d7ec" opacity=".42"/>
+  </pattern>
+  <mask id="right"><path d="M475 0h645v344H475z" fill="url(#fade)"/></mask>
+  <pattern id="ruler" width="60" height="16" patternUnits="userSpaceOnUse">
+    <path d="M0 0v10m12-10v5m12-5v5m12-5v5m12-5v5" stroke="#7be9e6" stroke-width="2" opacity=".65"/>
+  </pattern>
+</defs>
+<style>
+.bob{transform:translateY(171px)}
+@keyframes bob{0%{transform:translateY(173px)}10%{transform:translateY(177px)}20%{transform:translateY(173px)}30%{transform:translateY(171px)}40%{transform:translateY(163px)}50%{transform:translateY(173px)}60%{transform:translateY(177px)}70%{transform:translateY(173px)}80%{transform:translateY(171px)}90%{transform:translateY(163px)}100%{transform:translateY(173px)}}
+.leg{transform:rotate(22deg)}
+.far .leg{transform:rotate(-66deg)}
+@keyframes leg{0%{transform:rotate(-34deg)}10%{transform:rotate(-21deg)}20%{transform:rotate(3deg)}30%{transform:rotate(22deg)}40%{transform:rotate(25deg)}50%{transform:rotate(10deg)}60%{transform:rotate(-17deg)}70%{transform:rotate(-54deg)}80%{transform:rotate(-66deg)}90%{transform:rotate(-53deg)}100%{transform:rotate(-34deg)}}
+.shin{transform:rotate(10deg)}
+.far .shin{transform:rotate(97deg)}
+@keyframes shin{0%{transform:rotate(28deg)}10%{transform:rotate(37deg)}20%{transform:rotate(21deg)}30%{transform:rotate(10deg)}40%{transform:rotate(42deg)}50%{transform:rotate(94deg)}60%{transform:rotate(125deg)}70%{transform:rotate(125deg)}80%{transform:rotate(97deg)}90%{transform:rotate(50deg)}100%{transform:rotate(28deg)}}
+.foot{transform:rotate(-5deg)}
+.far .foot{transform:rotate(7deg)}
+@keyframes foot{0%{transform:rotate(-3deg)}10%{transform:rotate(-16deg)}20%{transform:rotate(-19deg)}30%{transform:rotate(-5deg)}40%{transform:rotate(-10deg)}50%{transform:rotate(-30deg)}60%{transform:rotate(-35deg)}70%{transform:rotate(-9deg)}80%{transform:rotate(7deg)}90%{transform:rotate(14deg)}100%{transform:rotate(-3deg)}}
+.arm{transform:rotate(-29deg)}
+.far .arm{transform:rotate(40deg)}
+@keyframes arm{0%{transform:rotate(52deg)}10%{transform:rotate(33deg)}20%{transform:rotate(1deg)}30%{transform:rotate(-29deg)}40%{transform:rotate(-42deg)}50%{transform:rotate(-34deg)}60%{transform:rotate(-16deg)}70%{transform:rotate(9deg)}80%{transform:rotate(40deg)}90%{transform:rotate(58deg)}100%{transform:rotate(52deg)}}
+.fore{transform:rotate(-88deg)}
+.far .fore{transform:rotate(-94deg)}
+@keyframes fore{0%{transform:rotate(-94deg)}10%{transform:rotate(-95deg)}20%{transform:rotate(-91deg)}30%{transform:rotate(-88deg)}40%{transform:rotate(-93deg)}50%{transform:rotate(-93deg)}60%{transform:rotate(-87deg)}70%{transform:rotate(-88deg)}80%{transform:rotate(-94deg)}90%{transform:rotate(-90deg)}100%{transform:rotate(-94deg)}}
+@keyframes ground{to{transform:translateX(-300px)}}
+@keyframes dash{to{stroke-dashoffset:-48}}
+@media (prefers-reduced-motion:no-preference){
+.bob{animation:bob 2.4s linear infinite}
+.leg{animation:leg 2.4s linear infinite}
+.shin{animation:shin 2.4s linear infinite}
+.foot{animation:foot 2.4s linear infinite}
+.arm{animation:arm 2.4s linear infinite}
+.fore{animation:fore 2.4s linear infinite}
+.far g{animation-delay:-1.2s}
+.track{animation:ground 2.4s linear infinite}
+.dots{animation:dash 4.8s linear infinite}
+}
+</style>
+<rect width="1120" height="344" fill="url(#base)"/>
+<ellipse cx="844" cy="172" rx="360" ry="290" fill="url(#light)"/>
+<g mask="url(#right)">
+  <path fill="url(#grid)" d="M475 0h645v344H475z"/>
+  <g fill="none" stroke="#73e5ea">
+    <circle cx="867" cy="174" r="144" opacity=".18"/>
+    <circle cx="867" cy="174" r="154" opacity=".32" stroke-dasharray="1 7.06" stroke-width="5"/>
+    <path d="M590 174H1120M867 0V304" stroke-dasharray="4 6" opacity=".38"/>
+    <path d="M722 69h-12v12m302-12h12v12M710 267v12h12m302-12v12h-12" opacity=".76" stroke-width="2"/>
+    <path d="M480 304H1120" opacity=".7"/>
+  </g>
+  <rect class="track" x="475" y="304" width="960" height="16" fill="url(#ruler)"/>
+</g>
+<g fill="#97b5ce" font-family="ui-monospace,monospace" font-size="12" letter-spacing="1.4">
+  <text x="1092" y="33" text-anchor="end">GAIT / 01</text>
+</g>
+<path d="M908.2 286.1C900.2 291.4 883.7 293.6 872.1 294.5C860.5 295.4 848.7 293.8 838.5 291.6C828.3 289.3 820.1 289.1 810.9 281.1C801.8 273.0 786.2 253.8 783.7 243.4C781.3 233.1 789.0 223.4 796.1 219.1C803.1 214.7 815.8 215.4 826.2 217.1C836.6 218.9 847.6 224.3 858.5 229.6C869.5 235.0 881.5 243.9 891.7 249.4C901.9 254.8 917.0 256.1 919.8 262.2C922.5 268.3 916.1 280.7 908.2 286.1Z" stroke="#65fce0" fill="none" opacity=".26" stroke-width="1.5"/><path class="dots" d="M908.2 286.1C900.2 291.4 883.7 293.6 872.1 294.5C860.5 295.4 848.7 293.8 838.5 291.6C828.3 289.3 820.1 289.1 810.9 281.1C801.8 273.0 786.2 253.8 783.7 243.4C781.3 233.1 789.0 223.4 796.1 219.1C803.1 214.7 815.8 215.4 826.2 217.1C836.6 218.9 847.6 224.3 858.5 229.6C869.5 235.0 881.5 243.9 891.7 249.4C901.9 254.8 917.0 256.1 919.8 262.2C922.5 268.3 916.1 280.7 908.2 286.1Z" stroke="#65fce0" stroke-width="2" stroke-dasharray="2 10" opacity=".66" fill="none"/>
+<path d="M877.6 154.9C882.4 156.9 889.5 159.8 897.6 157.5C905.7 155.1 918.4 148.2 926.2 141.0C934.0 133.8 941.1 122.8 944.2 114.3C947.3 105.7 944.9 90.8 944.8 89.7C944.7 88.7 944.8 100.7 943.7 108.0C942.6 115.4 942.4 127.1 938.3 133.8C934.2 140.5 927.2 145.2 919.2 148.5C911.1 151.7 898.4 153.7 890.1 153.2C881.7 152.7 871.2 145.2 869.1 145.5C867.0 145.8 872.9 152.9 877.6 154.9Z" stroke="#ffad76" fill="none" opacity=".26" stroke-width="1.5"/><path class="dots" d="M877.6 154.9C882.4 156.9 889.5 159.8 897.6 157.5C905.7 155.1 918.4 148.2 926.2 141.0C934.0 133.8 941.1 122.8 944.2 114.3C947.3 105.7 944.9 90.8 944.8 89.7C944.7 88.7 944.8 100.7 943.7 108.0C942.6 115.4 942.4 127.1 938.3 133.8C934.2 140.5 927.2 145.2 919.2 148.5C911.1 151.7 898.4 153.7 890.1 153.2C881.7 152.7 871.2 145.2 869.1 145.5C867.0 145.8 872.9 152.9 877.6 154.9Z" stroke="#ffad76" stroke-width="2" stroke-dasharray="2 10" opacity=".66" fill="none"/>
+<path d="M901.7 224.4C897.1 230.2 895.5 233.1 889.2 234.9C882.9 236.6 871.3 236.0 863.8 234.9C856.2 233.8 847.6 231.1 843.8 228.5C839.9 225.9 838.7 218.3 840.8 219.2C842.9 220.1 848.8 231.2 856.2 234.1C863.6 236.9 875.0 240.4 885.1 236.3C895.3 232.2 910.7 216.1 917.2 209.4C923.6 202.8 923.7 197.7 923.6 196.2C923.5 194.7 920.2 195.6 916.5 200.3C912.9 205.0 906.2 218.6 901.7 224.4Z" stroke="#65fce0" fill="none" opacity=".26" stroke-width="1.5"/><path class="dots" d="M901.7 224.4C897.1 230.2 895.5 233.1 889.2 234.9C882.9 236.6 871.3 236.0 863.8 234.9C856.2 233.8 847.6 231.1 843.8 228.5C839.9 225.9 838.7 218.3 840.8 219.2C842.9 220.1 848.8 231.2 856.2 234.1C863.6 236.9 875.0 240.4 885.1 236.3C895.3 232.2 910.7 216.1 917.2 209.4C923.6 202.8 923.7 197.7 923.6 196.2C923.5 194.7 920.2 195.6 916.5 200.3C912.9 205.0 906.2 218.6 901.7 224.4Z" stroke="#65fce0" stroke-width="2" stroke-dasharray="2 10" opacity=".66" fill="none"/>
+<g transform="translate(867 0)"><g class="bob"><g class="far" color="#ffa571">
+<g class="leg"><path d="M0 -5L-14 10L-5 62H5L14 14Z" fill="currentColor" opacity=".22"/><path d="M0 0V62" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+<circle r="8" fill="#0b2433" stroke="currentColor" stroke-width="1.5"/><circle r="4" fill="currentColor"/>
+<g transform="translate(0 62)">
+<g class="shin"><path d="M0 -5L-10 10L-5 62H5L10 14Z" fill="currentColor" opacity=".22"/><path d="M0 0V62" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+<circle r="8" fill="#0b2433" stroke="currentColor" stroke-width="1.5"/><circle r="4" fill="currentColor"/>
+<g transform="translate(0 62)">
+<g class="foot"><path d="M-6 -2L5 -4L27 5L28 9H-7Z" fill="currentColor" fill-opacity=".35" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M-6 8H27" stroke="currentColor" stroke-width="3"/></g>
+<circle r="7" fill="#0b2433" stroke="currentColor" stroke-width="1.5"/><circle r="3" fill="currentColor"/>
+</g></g></g></g>
+<g transform="translate(18 -77)">
+<g class="arm"><path d="M0 -5L-10 10L-5 45H5L10 14Z" fill="currentColor" opacity=".22"/><path d="M0 0V45" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+<circle r="8" fill="#0b2433" stroke="currentColor" stroke-width="1.5"/><circle r="4" fill="currentColor"/>
+<g transform="translate(0 45)">
+<g class="fore"><path d="M0 -5L-8 10L-5 42H5L8 14Z" fill="currentColor" opacity=".22"/><path d="M0 0V42" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+<circle r="8" fill="#0b2433" stroke="currentColor" stroke-width="1.5"/><circle r="4" fill="currentColor"/>
+<g transform="translate(0 42)">
+<path d="M0 0l-2 12 6 3" stroke="currentColor" stroke-width="9" stroke-linecap="round" fill="none"/>
+<circle r="6.8" fill="#0b2433" stroke="currentColor" stroke-width="1.5"/><circle r="2.8" fill="currentColor"/>
+</g></g></g></g></g>
+</g>
+<g color="#d3fff9" stroke-linejoin="round">
+  <path d="M0 6L-13 -8L-3 -44L0 -75L14 -89L30 -85L37 -61L17 -28L15 -4Z" fill="#113948" stroke="#64ccc9" stroke-width="2"/>
+  <path d="M0 0L18 -77L25 -97M-3 -44L18 -77L37 -61L-3 -44L17 -28Z" stroke="#88eee2" stroke-width="2" fill="none"/>
+  <path d="M0 0L18 -77L25 -97" fill="none" stroke="currentColor" stroke-width="4"/>
+  <path d="M25 -90L14 -107Q10 -126 30 -130Q50 -131 51 -112L55 -104L50 -102L47 -91L34 -92Z" fill="#134b5c" stroke="currentColor" stroke-width="2.8"/>
+  <path d="M19 -120L31 -109L49 -118M31 -109L36 -93" stroke="#70d6d4" fill="none" stroke-width="1.6"/>
+  <circle cx="31" cy="-109" r="4" fill="#70ffda"/><circle cx="45" cy="-110" r="2.4" fill="#fff"/>
+</g>
+<g color="#72f8de">
+<g class="leg"><path d="M0 -5L-14 10L-5 62H5L14 14Z" fill="currentColor" opacity=".22"/><path d="M0 0V62" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+<circle r="8" fill="#0b2433" stroke="currentColor" stroke-width="1.5"/><circle r="4" fill="currentColor"/>
+<g transform="translate(0 62)">
+<g class="shin"><path d="M0 -5L-10 10L-5 62H5L10 14Z" fill="currentColor" opacity=".22"/><path d="M0 0V62" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+<circle r="8" fill="#0b2433" stroke="currentColor" stroke-width="1.5"/><circle r="4" fill="currentColor"/>
+<g transform="translate(0 62)">
+<g class="foot"><path d="M-6 -2L5 -4L27 5L28 9H-7Z" fill="currentColor" fill-opacity=".35" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M-6 8H27" stroke="currentColor" stroke-width="3"/></g>
+<circle r="7" fill="#0b2433" stroke="currentColor" stroke-width="1.5"/><circle r="3" fill="currentColor"/>
+</g></g></g></g>
+<g transform="translate(18 -77)">
+<g class="arm"><path d="M0 -5L-10 10L-5 45H5L10 14Z" fill="currentColor" opacity=".22"/><path d="M0 0V45" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+<circle r="8" fill="#0b2433" stroke="currentColor" stroke-width="1.5"/><circle r="4" fill="currentColor"/>
+<g transform="translate(0 45)">
+<g class="fore"><path d="M0 -5L-8 10L-5 42H5L8 14Z" fill="currentColor" opacity=".22"/><path d="M0 0V42" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+<circle r="8" fill="#0b2433" stroke="currentColor" stroke-width="1.5"/><circle r="4" fill="currentColor"/>
+<g transform="translate(0 42)">
+<path d="M0 0l-2 12 6 3" stroke="currentColor" stroke-width="9" stroke-linecap="round" fill="none"/>
+<circle r="6.8" fill="#0b2433" stroke="currentColor" stroke-width="1.5"/><circle r="2.8" fill="currentColor"/>
+</g></g></g></g></g>
+</g></g></g>
+<g font-family="Arial,Helvetica,sans-serif">
+  <path d="M54 53h15l5 -10 7 20 6 -10h17" stroke="#6bf8dc" fill="none" stroke-width="3.5" stroke-linejoin="round"/>
+  <text x="120" y="60" font-size="19" letter-spacing="3.5" font-weight="bold" fill="#75f2da">AI RESEARCHER</text>
+  <g font-size="76" font-weight="bold" letter-spacing="-3.1" fill="#f3f8ff">
+    <text x="50" y="149">Venkat Chavan</text>
+    <text x="50" y="226">Nagabhushana</text>
+  </g>
+  <text x="54" y="290" font-size="26" fill="#c2d8e8">University of Agder <tspan fill="#6bf8dc"> / </tspan> Grimstad, Norway</text>
+</g>
+</svg>
